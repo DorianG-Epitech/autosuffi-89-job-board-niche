@@ -1,0 +1,8 @@
+{
+  "name": "autosuffi-89-job-board-niche",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  }
+}

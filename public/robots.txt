@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://autosuffi-89-job-board-niche.vercel.app/sitemap.xml
